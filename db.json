@@ -1,0 +1,354 @@
+{
+  "users": [
+    {
+      "id": "807e",
+      "name": "fathima shiba",
+      "email": "Shiba18012007@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "status": "Active"
+    },
+    {
+      "id": "7882",
+      "name": "farsana thasni",
+      "email": "farsana@gmail.com",
+      "password": "123123",
+      "role": "user",
+      "status": "Active"
+    },
+    {
+      "id": "0e3e",
+      "name": "shibbah",
+      "email": "Shibbah@gmail.com",
+      "password": "18012007",
+      "role": "user"
+    },
+    {
+      "id": "5a99",
+      "name": "faru",
+      "email": "faru@gmail.com",
+      "password": "11223344",
+      "role": "user"
+    },
+    {
+      "id": "35c3",
+      "name": "jaza",
+      "email": "jaza@gmail.com",
+      "password": "778899",
+      "role": "user"
+    },
+    {
+      "id": "fa5f",
+      "name": "ponnu",
+      "email": "ponnu@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "Blocked"
+    },
+    {
+      "id": "32c7",
+      "name": "kalyani",
+      "email": "kalyani@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "Blocked"
+    },
+    {
+      "id": "c11e",
+      "name": "rinsha",
+      "email": "rinsha@gmail.com",
+      "password": "654321",
+      "role": "user"
+    },
+    {
+      "id": "ab31",
+      "name": "sharigha",
+      "email": "sharigha019@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "22e7",
+      "name": "arjun nair",
+      "email": "arjunnair01@gmail.com",
+      "password": "654321",
+      "role": "user"
+    },
+    {
+      "id": "4ed7",
+      "name": "ANJALI",
+      "email": "anjali01@gmail.com",
+      "password": "123456",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "title": "SWISSTYLE Two Tone Chrono Look Analog Stainless Steel Watch-SS-GR6612 For Men",
+      "price": 1999,
+      "category": "men",
+      "image": "https://m.media-amazon.com/images/I/71gWkXN5RAL._SX385_.jpg",
+      "stock": "3"
+    },
+    {
+      "id": "3",
+      "title": "Women Rose Gold Watch",
+      "price": 2999,
+      "category": "women",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.we9Nx0UuWeWnP-VapQUrkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "stock": "9"
+    },
+    {
+      "id": "4",
+      "title": "Rose Gold Dial Watch with Stylish Diamond",
+      "price": 1799,
+      "category": "women",
+      "image": "https://tse1.explicit.bing.net/th/id/OIP.bzVRO-e9NuoiM3i4Zr7PKwHaLH?w=736&h=1104&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "stock": "3"
+    },
+    {
+      "id": "6",
+      "title": "SWISSTYLE Blue DIAL Analogue Watch for Men",
+      "price": 1299,
+      "category": "men",
+      "image": "https://m.media-amazon.com/images/I/51Ris0GtVYL._SY606_.jpg",
+      "stock": "0"
+    },
+    {
+      "id": "7",
+      "title": "SWISSTYLE Men's Quartz Watches, Stainless Steel and Rose Gold-Plated, Water Resistant",
+      "price": 1799,
+      "category": "men",
+      "image": "https://m.media-amazon.com/images/I/81dndkQpuQL._SX679_.jpg",
+      "stock": "1"
+    },
+    {
+      "id": "8",
+      "title": "SWISSTYLE Leather Expedition Brown Dial Analog Watch For Men-SS-GR168-BRW-BRW",
+      "price": 1799,
+      "category": "men",
+      "image": "https://m.media-amazon.com/images/I/61EVAb2XgRL._SX522_.jpg",
+      "stock": "4"
+    },
+    {
+      "id": "9",
+      "title": "Watch for Woman Round Studded Dial |Analogue Quartz",
+      "price": 1000,
+      "category": "women",
+      "image": "https://m.media-amazon.com/images/I/81jHVq+CDzL._SY500_.jpg",
+      "stock": "5"
+    },
+    {
+      "id": "10",
+      "title": "Guess Analog Silver Dial Women's Watch - W1156L1",
+      "price": 2999,
+      "category": "women",
+      "image": "https://m.media-amazon.com/images/I/81AQA4DmjqL._SX522_.jpg",
+      "stock": "1"
+    },
+    {
+      "id": "11",
+      "title": "Blue Dial Silver Band Stainless Steel Chain Analog Wrist Watch for Women",
+      "price": 799,
+      "category": "women",
+      "image": "https://m.media-amazon.com/images/I/81jnv+iz+ZL._SX679_.jpg",
+      "stock": "1"
+    },
+    {
+      "id": "12",
+      "title": "Giordano Shimmer Collection Analog Watch for Women with Diamond Studded Case, Shimmer Dial and Stylish Stainless Steel Strap",
+      "price": 2799,
+      "category": "women",
+      "image": "https://m.media-amazon.com/images/I/71vPH7NFDDL._SX522_.jpg"
+    },
+    {
+      "id": "03b1",
+      "image": "https://m.media-amazon.com/images/I/51oldet9suL.jpg",
+      "title": "shock",
+      "category": "women",
+      "price": 2999,
+      "stock": 2
+    }
+  ],
+  "wishlist": [],
+  "orders": [
+    {
+      "id": "8b57",
+      "userEmail": "jaza@gmail.com",
+      "items": [
+        {
+          "id": "7",
+          "title": "SWISSTYLE Men's Quartz Watches, Stainless Steel and Rose Gold-Plated, Water Resistant",
+          "price": 1799,
+          "category": "men",
+          "image": "https://m.media-amazon.com/images/I/81dndkQpuQL._SX679_.jpg",
+          "stock": "1",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 1799,
+      "discount": 179.9,
+      "total": 1619.1,
+      "coupon": "SAVE10",
+      "status": "Placed",
+      "date": "23/02/2026, 14:41:49"
+    },
+    {
+      "id": "688f",
+      "userEmail": "Shibbah@gmail.com",
+      "items": [
+        {
+          "id": "6",
+          "title": "SWISSTYLE Blue DIAL Analogue Watch for Men",
+          "price": 1299,
+          "category": "men",
+          "image": "https://m.media-amazon.com/images/I/51Ris0GtVYL._SY606_.jpg",
+          "stock": "0",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 1299,
+      "discount": 0,
+      "total": 1299,
+      "coupon": null,
+      "status": "Placed",
+      "date": "23/02/2026, 14:44:37"
+    },
+    {
+      "id": "3e21",
+      "userEmail": "faru@gmail.com",
+      "items": [
+        {
+          "id": "6",
+          "title": "SWISSTYLE Blue DIAL Analogue Watch for Men",
+          "price": 1299,
+          "category": "men",
+          "image": "https://m.media-amazon.com/images/I/51Ris0GtVYL._SY606_.jpg",
+          "stock": "0",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 1299,
+      "discount": 129.9,
+      "total": 1169.1,
+      "coupon": "SAVE10",
+      "status": "Placed",
+      "date": "23/02/2026, 14:45:51"
+    },
+    {
+      "id": "1c3a",
+      "userEmail": "ponnu@gmail.com",
+      "items": [
+        {
+          "id": "3",
+          "title": "Women Rose Gold Watch",
+          "price": 2999,
+          "category": "women",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.we9Nx0UuWeWnP-VapQUrkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "stock": "9",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 2999,
+      "discount": 299.9,
+      "total": 2699.1,
+      "coupon": "SAVE10",
+      "status": "Placed",
+      "date": "26/02/2026, 10:05:13"
+    },
+    {
+      "id": "4498",
+      "userEmail": "kalyani@gmail.com",
+      "items": [
+        {
+          "id": "3",
+          "title": "Women Rose Gold Watch",
+          "price": 2999,
+          "category": "women",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.we9Nx0UuWeWnP-VapQUrkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "stock": "9",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 2999,
+      "discount": 0,
+      "total": 2999,
+      "coupon": null,
+      "status": "Placed",
+      "date": "27/02/2026, 10:16:50"
+    },
+    {
+      "id": "ee7d",
+      "userEmail": "rinsha@gmail.com",
+      "items": [
+        {
+          "id": "3",
+          "title": "Women Rose Gold Watch",
+          "price": 2999,
+          "category": "women",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.we9Nx0UuWeWnP-VapQUrkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "stock": "9",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "title": "SWISSTYLE Two Tone Chrono Look Analog Stainless Steel Watch-SS-GR6612 For Men",
+          "price": 1999,
+          "category": "men",
+          "image": "https://m.media-amazon.com/images/I/71gWkXN5RAL._SX385_.jpg",
+          "stock": "3",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 4998,
+      "discount": 0,
+      "total": 4998,
+      "coupon": null,
+      "status": "Shipped",
+      "date": "02/03/2026, 10:57:29"
+    },
+    {
+      "id": "2279",
+      "userEmail": "sharigha019@gmail.com",
+      "items": [
+        {
+          "id": "3",
+          "title": "Women Rose Gold Watch",
+          "price": 2999,
+          "category": "women",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.we9Nx0UuWeWnP-VapQUrkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "stock": "9",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 2999,
+      "discount": 0,
+      "total": 2999,
+      "coupon": null,
+      "status": "Placed",
+      "date": "03/04/2026, 16:41:09"
+    },
+    {
+      "id": "cb7a",
+      "userEmail": "anjali01@gmail.com",
+      "items": [
+        {
+          "id": "3",
+          "title": "Women Rose Gold Watch",
+          "price": 2999,
+          "category": "women",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.we9Nx0UuWeWnP-VapQUrkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "stock": "9",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 2999,
+      "discount": 0,
+      "total": 2999,
+      "coupon": null,
+      "status": "Placed",
+      "date": "03/04/2026, 16:54:07"
+    }
+  ]
+}
